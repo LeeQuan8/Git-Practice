@@ -1,2 +1,1 @@
-This is my firat Git exercire.
-test 2
+This is my first Git exercise.
